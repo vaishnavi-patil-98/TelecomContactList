@@ -1,0 +1,25 @@
+
+<suite name="Telecom Contact API Test Suite">
+    <test name="API Tests">
+        <classes>
+            <class name="api.tests.UserTests">
+                <methods>
+                    <include name="testAddNewUser"/>
+                    <include name="testGetUserProfile"/>
+                    <include name="testUpdateUser"/>
+                    <include name="testLoginUser"/>
+                    <include name="testLogoutUser"/>
+                </methods>
+            </class>
+            <class name="api.tests.ContactTests">
+                <methods>
+                    <include name="testAddContact"/>
+                    <include name="testGetContactList"/>
+                    <include name="testGetContact"/>
+                    <include name="testUpdateFullContact"/>
+                    <include name="testUpdatePartialContact"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>

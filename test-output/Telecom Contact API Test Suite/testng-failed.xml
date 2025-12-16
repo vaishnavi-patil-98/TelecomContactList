@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Telecom Contact API Test Suite]">
+  <test thread-count="5" name="API Tests(failed)">
+    <classes>
+      <class name="api.tests.ContactTests">
+        <methods>
+          <include name="testGetContact"/>
+          <include name="testUpdatePartialContact"/>
+          <include name="testGetContactList"/>
+          <include name="tearDown"/>
+          <include name="testUpdateFullContact"/>
+          <include name="afterMethod"/>
+          <include name="setup"/>
+          <include name="testAddContact"/>
+        </methods>
+      </class> <!-- api.tests.ContactTests -->
+      <class name="api.tests.UserTests">
+        <methods>
+          <include name="setupTestData"/>
+          <include name="testLoginUser"/>
+          <include name="testLogoutUser"/>
+          <include name="testAddNewUser"/>
+          <include name="tearDown"/>
+          <include name="testGetUserProfile"/>
+          <include name="testUpdateUser"/>
+          <include name="setup"/>
+          <include name="afterMethod"/>
+        </methods>
+      </class> <!-- api.tests.UserTests -->
+    </classes>
+  </test> <!-- API Tests(failed) -->
+</suite> <!-- Failed suite [Telecom Contact API Test Suite] -->
